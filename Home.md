@@ -12,7 +12,7 @@
 
 > 연습입니다.
 
-'''
+```
 public static void main(String args[]){
 }
-'''
+```
