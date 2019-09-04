@@ -1,7 +1,11 @@
 ## 제목
 
-## 여기는 본문
 
-* 사용 언어 및 버전
+## 사용 언어 및 버전
+* Java
+* oracle
 
-* Db2Excel 기능
+
+## 기능
+* Db2Excel 
+* Excel2Db 
